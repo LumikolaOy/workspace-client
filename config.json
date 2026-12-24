@@ -1,0 +1,8 @@
+{
+  "env": "production",
+  "api_base": "https://5-222-171-51.sslip.io/api/v1",
+  "api_key": "wk_live_58beb8732f2959f081bc15c17617184a",
+  "admin_url": "https://5-222-171-51.sslip.io/admin",
+  "admin_user": "admin",
+  "admin_password": "wk_live_58beb8732f2959f081bc15c17617184a"
+}
